@@ -229,7 +229,7 @@
     "uiohook-napi": "1.5.5"
   },
   "devDependencies": {
-    "electron": "^45.3.3",
+    "electron": "^45.4.1",
     "electron-builder": "^26.18.0"
   },
   "overrides": {
